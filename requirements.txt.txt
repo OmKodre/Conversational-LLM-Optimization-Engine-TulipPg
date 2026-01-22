@@ -1,0 +1,11 @@
+torch
+transformers
+pandas
+numpy
+optuna
+scikit-learn
+rouge-score
+sacrebleu
+bert-score
+tqdm
+jupyter
